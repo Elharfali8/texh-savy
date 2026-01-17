@@ -1,26 +1,63 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --primary: '#4F46E5',
+  --secondary: '#6366F1',
+  --accent: '#10B981',
+  --neutralLight: '#F9FAFB',
+  --neutralDark: '#111827', 
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+/* Example body background */
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--neutralLight);
+  color: var(--neutralDark);
+  font-family: 'Inter', sans-serif;
+}
+
+/* Gradient background */
+.bg-gradient-hero {
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: #4F46E5;
+  color: white;
+  padding: 0.5rem 1.25rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #6366F1;
+}
+
+/* Accent text */
+.text-accent {
+  color: var(--accent);
+}
+
+.gradient-title {
+  /* Gradient for text */
+  background: linear-gradient(
+    90deg, 
+    rgba(79, 70, 229, 1) 13%, 
+    rgba(16, 185, 129, 1) 100%
+  );
+
+  /* Make the gradient apply to text */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  /* Optional for other browsers */
+  background-clip: text;
+  color: transparent;
+
+  font-size: 30px; /* Adjust size */
+  font-weight: 700;
+  text-align: center;
+
+   
 }
