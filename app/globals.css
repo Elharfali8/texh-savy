@@ -17,7 +17,7 @@ body {
 
 /* Gradient background */
 .bg-gradient-hero {
-  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  background: linear-gradient(135deg, #4F46E5, #fff);
 }
 
 /* Buttons */
